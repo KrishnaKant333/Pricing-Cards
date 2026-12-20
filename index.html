@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Responsive monthly and yearly pricing cards for a sample SaaS product."
+    />
+    <title>Orbit Plans - Pricing</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="pricing-section">
+      <div class="pricing-header">
+        <p class="eyebrow">Simple pricing</p>
+        <h1>Choose the plan that fits</h1>
+        <p class="intro">
+          Start small, upgrade when you need to, and save 20% with yearly billing.
+        </p>
+
+        <div class="billing-toggle" role="group" aria-label="Billing period">
+          <button
+            id="monthly"
+            class="toggle-button active"
+            type="button"
+            aria-pressed="true"
+          >
+            Monthly
+          </button>
+          <button
+            id="yearly"
+            class="toggle-button"
+            type="button"
+            aria-pressed="false"
+          >
+            Yearly
+            <span class="save-label">Save 20%</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="plan-grid" aria-label="Pricing plans">
+        <article class="plan-card">
+          <div class="plan-heading">
+            <h2>Starter</h2>
+            <p>For individuals getting started.</p>
+          </div>
+
+          <div class="price-row">
+            <span class="currency">₹</span>
+            <p class="price" data-monthly="499" data-yearly="4790">499</p>
+            <p class="unit">per month</p>
+          </div>
+
+          <ul class="features">
+            <li>1 active project</li>
+            <li>5 GB storage</li>
+            <li>Basic analytics</li>
+            <li>Email support</li>
+            <li>Community access</li>
+          </ul>
+
+          <a class="cta-button" href="#starter" aria-label="Choose Starter plan">
+            Choose Starter
+          </a>
+        </article>
+
+        <article class="plan-card popular">
+          <div class="ribbon">Popular</div>
+          <div class="plan-heading">
+            <h2>Pro</h2>
+            <p>For growing teams and projects.</p>
+          </div>
+
+          <div class="price-row">
+            <span class="currency">₹</span>
+            <p class="price" data-monthly="999" data-yearly="9590">999</p>
+            <p class="unit">per month</p>
+          </div>
+
+          <ul class="features">
+            <li>10 active projects</li>
+            <li>50 GB storage</li>
+            <li>Advanced analytics</li>
+            <li>Priority support</li>
+            <li>Team collaboration</li>
+          </ul>
+
+          <a class="cta-button cta-primary" href="#pro" aria-label="Choose Pro plan">
+            Choose Pro
+          </a>
+        </article>
+
+        <article class="plan-card">
+          <div class="ribbon ribbon-secondary">Best Value</div>
+          <div class="plan-heading">
+            <h2>Team</h2>
+            <p>For established businesses.</p>
+          </div>
+
+          <div class="price-row">
+            <span class="currency">₹</span>
+            <p class="price" data-monthly="1499" data-yearly="14390">1499</p>
+            <p class="unit">per month</p>
+          </div>
+
+          <ul class="features">
+            <li>Unlimited projects</li>
+            <li>200 GB storage</li>
+            <li>Custom reports</li>
+            <li>Dedicated support</li>
+            <li>Admin controls</li>
+          </ul>
+
+          <a class="cta-button" href="#team" aria-label="Choose Team plan">
+            Choose Team
+          </a>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
